@@ -27,3 +27,6 @@
 [submodule "arena-fl-server-llm"]
 	path = arena-fl-server-llm
 	url = https://github.com/ai4os/arena-fl-server-llm
+[submodule "ai4os-scilifelab"]
+	path = ai4os-scilifelab
+	url = https://github.com/ai4os/ai4os-scilifelab
